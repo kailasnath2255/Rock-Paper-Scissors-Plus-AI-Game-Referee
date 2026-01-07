@@ -222,9 +222,7 @@ python game_referee.py
 
 **Example:**
 ```
-============================================================
-🎮 ROCK-PAPER-SCISSORS-PLUS REFEREE
-============================================================
+ ROCK-PAPER-SCISSORS-PLUS REFEREE
 
 Game Rules:
 1. Best of 3 rounds (auto-ends after 3)
@@ -304,8 +302,8 @@ python validate_requirements.py
 ```
 
 **Expected:**
-- ✅ 35/35 unit tests passing
-- ✅ 12/12 requirement validations passing
+-  35/35 unit tests passing
+-  12/12 requirement validations passing
 
 ---
 
@@ -406,43 +404,43 @@ python validate_requirements.py
 
 ## Requirements Fulfillment
 
-### ✅ Game Rules (7/7)
-- ✅ Best of 3 rounds with auto-termination
-- ✅ Rock, paper, scissors, bomb all valid
-- ✅ Bomb beats all other moves
-- ✅ Bomb vs bomb = draw
-- ✅ Bomb limited to once per player
-- ✅ Invalid input wastes round (no crash)
-- ✅ Standard RPS rules enforced
+###  Game Rules (7/7)
+-  Best of 3 rounds with auto-termination
+-  Rock, paper, scissors, bomb all valid
+-  Bomb beats all other moves
+-  Bomb vs bomb = draw
+-  Bomb limited to once per player
+-  Invalid input wastes round (no crash)
+-  Standard RPS rules enforced
 
-### ✅ Functional Requirements (6/6)
-- ✅ Rules explained in ≤5 lines
-- ✅ User prompted for move each round
-- ✅ Input validated and interpreted
-- ✅ Round outcome explained clearly
-- ✅ Round count and score tracked
-- ✅ Game ends automatically with result
+###  Functional Requirements (6/6)
+-  Rules explained in ≤5 lines
+-  User prompted for move each round
+-  Input validated and interpreted
+-  Round outcome explained clearly
+-  Round count and score tracked
+-  Game ends automatically with result
 
-### ✅ Technical Constraints (6/6)
-- ✅ Python 3.11+ implementation
-- ✅ Google ADK (google-generativeai) integrated
-- ✅ 3 explicit ADK tools defined
-- ✅ Tools used for state mutation & validation
-- ✅ No databases or external APIs
-- ✅ Game state outside of prompt
+###  Technical Constraints (6/6)
+-  Python 3.11+ implementation
+-  Google ADK (google-generativeai) integrated
+-  3 explicit ADK tools defined
+-  Tools used for state mutation & validation
+-  No databases or external APIs
+-  Game state outside of prompt
 
-### ✅ Architecture (4/4)
-- ✅ Intent understanding separated (validate_move)
-- ✅ Game logic separated (GameLogic class)
-- ✅ Response generation separated (GameReferee)
-- ✅ Clear agent boundaries defined
+###  Architecture (4/4)
+-  Intent understanding separated (validate_move)
+-  Game logic separated (GameLogic class)
+-  Response generation separated (GameReferee)
+-  Clear agent boundaries defined
 
-### ✅ Output (5/5)
-- ✅ Clear round-by-round feedback
-- ✅ Round number displayed
-- ✅ Moves played shown
-- ✅ Round winner indicated
-- ✅ Final result clearly stated
+###  Output (5/5)
+-  Clear round-by-round feedback
+-  Round number displayed
+-  Moves played shown
+-  Round winner indicated
+-  Final result clearly stated
 
 ---
 
@@ -492,11 +490,11 @@ python validate_requirements.py
 ## Tradeoffs
 
 ### What We Did Well
-- ✅ Clear separation of concerns
-- ✅ Comprehensive testing (35 tests)
-- ✅ Flexible architecture (works with/without LLM)
-- ✅ Production-ready error handling
-- ✅ Well-documented code
+-  Clear separation of concerns
+-  Comprehensive testing (35 tests)
+-  Flexible architecture (works with/without LLM)
+-  Production-ready error handling
+-  Well-documented code
 
 ### What Could Be Improved With More Time
 - Could add multiplayer support
@@ -552,12 +550,12 @@ python validate_requirements.py
 ## Summary
 
 This solution demonstrates:
-- ✅ **Correct Logic**: All game rules implemented and tested (35 unit tests)
-- ✅ **Quality State Modeling**: GameState class with full persistence
-- ✅ **Clear Architecture**: Separation of intent understanding, logic, and response generation
-- ✅ **Proper ADK Usage**: 3 explicit tools using function calling
-- ✅ **Production Quality**: Error handling, testing, documentation
-- ✅ **Flexibility**: Works with or without LLM
+-  **Correct Logic**: All game rules implemented and tested (35 unit tests)
+-  **Quality State Modeling**: GameState class with full persistence
+-  **Clear Architecture**: Separation of intent understanding, logic, and response generation
+-  **Proper ADK Usage**: 3 explicit tools using function calling
+-  **Production Quality**: Error handling, testing, documentation
+-  **Flexibility**: Works with or without LLM
 
 **Ready for immediate submission. All requirements met. 100% test coverage.**
 
@@ -575,6 +573,4 @@ This solution demonstrates:
 
 ---
 
-**Status: ✅ COMPLETE AND READY FOR SUBMISSION**
 
-*Last Updated: January 7, 2026*
