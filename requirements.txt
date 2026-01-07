@@ -1,0 +1,6 @@
+"""
+Requirements for the Rock-Paper-Scissors-Plus Game Referee.
+"""
+
+google-generativeai>=0.4.0
+python-dotenv>=1.0.0
